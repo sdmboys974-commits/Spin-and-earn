@@ -1,0 +1,2 @@
+# Spin-and-earn
+On
